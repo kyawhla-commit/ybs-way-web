@@ -55,10 +55,10 @@ export default function Home() {
             YBS Way
           </h1>
           <p className="text-2xl text-slate-700 dark:text-slate-300 font-semibold mb-2">
-            Real-time Bus Tracking
+            Yangon Bus Routes & Trip Planner
           </p>
           <p className="text-lg text-slate-500 dark:text-slate-400">
-            Track your bus, plan your journey, stay updated
+            Find bus routes, explore stops, and plan your journey
           </p>
         </div>
 
@@ -67,20 +67,20 @@ export default function Home() {
           {[
             {
               icon: "map",
-              title: "Live Tracking",
-              desc: "Real-time bus location updates",
+              title: "Bus Routes & Stops",
+              desc: "Explore YBS routes and find nearby bus stops",
               gradient: "from-blue-500 to-cyan-500",
             },
             {
               icon: "bell",
-              title: "Smart Alerts",
-              desc: "Get notified about your routes",
+              title: "Journey Reminders",
+              desc: "Get reminders as you approach your stop",
               gradient: "from-indigo-500 to-purple-500",
             },
             {
               icon: "route",
               title: "Route Planning",
-              desc: "Find the best routes instantly",
+              desc: "Find routes between your starting point and destination",
               gradient: "from-purple-500 to-pink-500",
             },
           ].map((feature, idx) => (
@@ -136,7 +136,7 @@ export default function Home() {
               Download Now
             </h2>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-              Get the YBS Way app and start tracking your bus in real-time.
+              Download YBS Way to explore Yangon bus routes and plan your next trip.
             </p>
           </div>
           
@@ -169,7 +169,7 @@ export default function Home() {
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              21 MB
+              24.9 MB
             </span>
             <span className="flex items-center gap-2">
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">

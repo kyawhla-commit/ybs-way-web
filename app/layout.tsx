@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "YBS Way - Real-time Bus Tracking",
-  description: "Download YBS Way Android app for real-time bus tracking and notifications in Yangon",
+  title: "YBS Way - Yangon Bus Routes & Trip Planner",
+  description: "Explore Yangon bus routes, find nearby stops, plan your journey, and get stop reminders with the YBS Way Android app.",
   icons: {
     icon: '/ybs-logo.png',
   },
