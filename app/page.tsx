@@ -1,4 +1,8 @@
+import { statSync } from "node:fs";
 import Image from "next/image";
+import update from "../public/app-update.json";
+
+const apkSizeMB = (statSync(`public/${update.apkUrl}`).size / 1_000_000).toFixed(1);
 
 export default function Home() {
   return (
@@ -133,16 +137,16 @@ export default function Home() {
         <div className="bg-gradient-to-br from-white/90 to-blue-50/90 dark:from-slate-800/90 dark:to-slate-900/90 backdrop-blur-sm p-10 rounded-3xl shadow-2xl border border-slate-200/50 dark:border-slate-700/50 w-full max-w-lg">
           <div className="mb-6">
             <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-3">
-              Download Now
+              YBS Way {update.latestVersionName}
             </h2>
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-              Download YBS Way to explore Yangon bus routes and plan your next trip.
+              {update.message}
             </p>
           </div>
           
           <a
-            href="/ybs-way.apk"
-            download="ybs-way.apk"
+            href={`/${update.apkUrl}`}
+            download={update.apkUrl}
             className="group relative inline-flex items-center justify-center gap-3 w-full h-16 px-8 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-700 hover:via-indigo-700 hover:to-purple-700 text-white rounded-2xl font-bold text-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 overflow-hidden"
           >
             <span className="absolute inset-0 bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 opacity-0 group-hover:opacity-20 transition-opacity duration-300"></span>
@@ -169,7 +173,7 @@ export default function Home() {
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
               </svg>
-              24.9 MB
+              {apkSizeMB} MB
             </span>
             <span className="flex items-center gap-2">
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">

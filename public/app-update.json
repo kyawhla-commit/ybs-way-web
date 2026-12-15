@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.0.5",
+  "latestVersionCode": 7,
+  "latestVersionName": "1.1.0",
   "minimumSupportedVersionCode": 3,
-  "required": true,
+  "required": false,
   "apkUrl": "ybs-way.apk",
   "title": "Application Update",
-  "message": "YBS Way 1.0.5 adds System, Light, and Dark appearance modes, reliable audible stop and destination reminders, plus encrypted local card and notification history."
+  "message": "Compare routes, filter by bus number or YPS, and find stops near a map pin. Share a trip with a link or QR code."
 }
